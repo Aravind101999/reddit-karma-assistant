@@ -1,0 +1,476 @@
+{
+  "account": {
+    "username": "houseofpanther345",
+    "chrome_profile": "aravindbala101@gmail.com",
+    "verified_email": true,
+    "current_link_karma": 1,
+    "current_comment_karma": 0,
+    "target_karma": 100,
+    "account_age_days": 5
+  },
+  "categories": {
+    "korean_skincare_and_beauty": {
+      "priority": "High",
+      "communities": [
+        {
+          "name": "r/AsianBeauty",
+          "subscribers": 3827679,
+          "joined": true,
+          "weekly_activity": "Very High",
+          "tier": 1,
+          "karma_threshold": "Moderate (10+ recommended)",
+          "strategy": "Answer questions on HG products, textures, and ingredient pairings",
+          "rule_friction": "High",
+          "viewer_traffic": "Massive (3.8M)",
+          "viewer_priority_score": 6,
+          "notes": "Massive viewers but strict AutoMod rules and post approvals"
+        },
+        {
+          "name": "r/KoreanBeauty",
+          "subscribers": 380705,
+          "joined": true,
+          "weekly_activity": "High",
+          "tier": 1,
+          "karma_threshold": "Low",
+          "strategy": "Focus on Korean routine ordering and hydrating toner comparisons",
+          "rule_friction": "Moderate",
+          "viewer_priority_score": 6
+        },
+        {
+          "name": "r/koreanskincare",
+          "subscribers": 197076,
+          "joined": true,
+          "weekly_activity": "High",
+          "tier": 1,
+          "karma_threshold": "Low (Already safe)",
+          "strategy": "Top candidate for early phase. Quick advice on barrier repair and gentle actives",
+          "rule_friction": "Low",
+          "viewer_traffic": "Active (197k)",
+          "viewer_priority_score": 8,
+          "notes": "Low rules, friendly, responsive OP upvotes"
+        },
+        {
+          "name": "r/kbeauty",
+          "subscribers": 82516,
+          "joined": true,
+          "weekly_activity": "Moderate",
+          "tier": 2,
+          "karma_threshold": "Low",
+          "strategy": "Product comparisons and brand reviews",
+          "rule_friction": "Moderate",
+          "viewer_priority_score": 6
+        },
+        {
+          "name": "r/30PlusKoreanSkincare",
+          "subscribers": 17702,
+          "joined": true,
+          "weekly_activity": "Moderate",
+          "tier": 2,
+          "karma_threshold": "Low",
+          "strategy": "Target anti-aging, hydration layering, and peptide inquiries",
+          "rule_friction": "Moderate",
+          "viewer_priority_score": 6
+        },
+        {
+          "name": "r/KoreaSeoulBeauty",
+          "subscribers": 38324,
+          "joined": true,
+          "weekly_activity": "Moderate",
+          "tier": 2,
+          "karma_threshold": "Low",
+          "strategy": "Treatment procedures, clinic experiences, and post-procedure aftercare",
+          "rule_friction": "Moderate",
+          "viewer_priority_score": 6
+        },
+        {
+          "name": "r/KoreaTravelBeauty",
+          "subscribers": 7601,
+          "joined": true,
+          "weekly_activity": "Niche",
+          "tier": 3,
+          "karma_threshold": "Low",
+          "strategy": "Tourist clinic advice and duty-free skincare shopping",
+          "rule_friction": "Moderate",
+          "viewer_priority_score": 6
+        },
+        {
+          "name": "r/K_beauty_insider",
+          "subscribers": 10000,
+          "joined": true,
+          "weekly_activity": "Niche",
+          "tier": 3,
+          "karma_threshold": "Low",
+          "strategy": "Emerging brand formulations and ingredient analysis",
+          "rule_friction": "Moderate",
+          "viewer_priority_score": 6
+        }
+      ]
+    },
+    "indian_skincare_and_beauty": {
+      "priority": "High",
+      "communities": [
+        {
+          "name": "r/IndianSkincareAddicts",
+          "subscribers": 325673,
+          "joined": true,
+          "weekly_activity": "Very High",
+          "tier": 1,
+          "karma_threshold": "Moderate (Post flairs: Help / Review)",
+          "strategy": "Very active discussion on humid climate skincare, pharmacy actives, and sunscreen",
+          "rule_friction": "Moderate",
+          "viewer_priority_score": 6
+        },
+        {
+          "name": "r/IndianBeautyTalks",
+          "subscribers": 111346,
+          "joined": true,
+          "weekly_activity": "High",
+          "tier": 1,
+          "karma_threshold": "Low-Moderate",
+          "strategy": "Haircare and skincare product reviews and comparisons",
+          "rule_friction": "Low",
+          "viewer_traffic": "Active (111k)",
+          "viewer_priority_score": 8,
+          "notes": "Relaxed Desi beauty sub, much lower friction than ISA"
+        },
+        {
+          "name": "r/SkinSolutionsindia",
+          "subscribers": 23779,
+          "joined": true,
+          "weekly_activity": "Moderate",
+          "tier": 2,
+          "karma_threshold": "Low",
+          "strategy": "Problem-specific advice (hyperpigmentation, acne marks)",
+          "rule_friction": "Moderate",
+          "viewer_priority_score": 6
+        },
+        {
+          "name": "r/IndiaSkincare",
+          "subscribers": 14155,
+          "joined": true,
+          "weekly_activity": "Moderate",
+          "tier": 2,
+          "karma_threshold": "Low",
+          "strategy": "Budget alternatives and simple routine building",
+          "rule_friction": "Moderate",
+          "viewer_priority_score": 6
+        },
+        {
+          "name": "r/IndianSkincareDiaries",
+          "subscribers": 2260,
+          "joined": true,
+          "weekly_activity": "Active Niche",
+          "tier": 3,
+          "karma_threshold": "Zero (Immediate high engagement)",
+          "strategy": "High reply visibility, OP consistently upvotes answers",
+          "rule_friction": "Zero",
+          "viewer_traffic": "Niche (2.2k)",
+          "viewer_priority_score": 7,
+          "notes": "Zero rules, instant OP upvotes"
+        }
+      ]
+    },
+    "plastic_surgery_and_cosmetic_treatments": {
+      "priority": "High",
+      "communities": [
+        {
+          "name": "r/PlasticSurgery",
+          "subscribers": 315000,
+          "joined": false,
+          "banned": true,
+          "status": "BLACKLISTED - DO NOT TOUCH",
+          "weekly_activity": "DO_NOT_POST",
+          "tier": 999,
+          "karma_threshold": "Moderate",
+          "strategy": "Objective, supportive advice on recovery timelines, swelling stages, and consultation prep",
+          "rule_friction": "Low-Moderate",
+          "viewer_traffic": "High (384k)",
+          "viewer_priority_score": -999,
+          "notes": "High engagement, straightforward rules, recovery advice ranks high"
+        },
+        {
+          "name": "r/rhinoplastyquestions",
+          "subscribers": 36348,
+          "joined": true,
+          "weekly_activity": "High",
+          "tier": 2,
+          "karma_threshold": "Low",
+          "strategy": "Taping techniques, tip swelling duration, and salt intake advice",
+          "rule_friction": "Moderate",
+          "viewer_priority_score": 6
+        },
+        {
+          "name": "r/SeoulPlasticSurgery",
+          "subscribers": 24968,
+          "joined": true,
+          "weekly_activity": "Moderate",
+          "tier": 2,
+          "karma_threshold": "Low",
+          "strategy": "Gangnam clinic booking, translator tips, and post-op care in Seoul",
+          "rule_friction": "Moderate",
+          "viewer_priority_score": 6
+        },
+        {
+          "name": "r/KoreaPlasticSurgery",
+          "subscribers": 15427,
+          "joined": true,
+          "weekly_activity": "Moderate",
+          "tier": 2,
+          "karma_threshold": "Low",
+          "strategy": "Consultation insights and surgical procedure recovery",
+          "rule_friction": "Moderate",
+          "viewer_priority_score": 6
+        },
+        {
+          "name": "r/Facelift_Surgery",
+          "subscribers": 21214,
+          "joined": true,
+          "weekly_activity": "Moderate",
+          "tier": 2,
+          "karma_threshold": "Low",
+          "strategy": "Incision care and recovery timelines",
+          "rule_friction": "Moderate",
+          "viewer_priority_score": 6
+        },
+        {
+          "name": "r/jawsurgery",
+          "subscribers": 65621,
+          "joined": true,
+          "weekly_activity": "High",
+          "tier": 2,
+          "karma_threshold": "Low",
+          "strategy": "Liquid diet tips, numbness recovery, and band management",
+          "rule_friction": "Moderate",
+          "viewer_priority_score": 6
+        },
+        {
+          "name": "r/chinlipo",
+          "subscribers": 10699,
+          "joined": true,
+          "weekly_activity": "Moderate",
+          "tier": 2,
+          "karma_threshold": "Low",
+          "strategy": "Compression garment discipline and lymphatic drainage massage",
+          "rule_friction": "Moderate",
+          "viewer_priority_score": 6
+        },
+        {
+          "name": "r/BotoxSupportCommunity",
+          "subscribers": 7396,
+          "joined": true,
+          "weekly_activity": "Niche",
+          "tier": 3,
+          "karma_threshold": "Low",
+          "strategy": "Dysport/Botox onset timelines, brow heaviness reassurance",
+          "rule_friction": "Moderate",
+          "viewer_priority_score": 6
+        },
+        {
+          "name": "r/CosmeticSurgery",
+          "subscribers": 42000,
+          "joined": true,
+          "weekly_activity": "Moderate",
+          "tier": 2,
+          "karma_threshold": "Low",
+          "strategy": "General non-invasive treatments, RF microneedling, and lasers",
+          "rule_friction": "Moderate",
+          "viewer_priority_score": 6
+        }
+      ],
+      "enabled": false,
+      "quarantined": true
+    },
+    "skincare_dermatology_and_treatments": {
+      "priority": "Very High",
+      "communities": [
+        {
+          "name": "r/30PlusSkinCare",
+          "subscribers": 2457118,
+          "joined": true,
+          "weekly_activity": "Very High",
+          "tier": 1,
+          "karma_threshold": "Low-Moderate",
+          "strategy": "Nuanced, mature discussions on tretinoin, barrier support, and sun damage",
+          "rule_friction": "Moderate",
+          "viewer_traffic": "Massive (2.45M)",
+          "viewer_priority_score": 9,
+          "notes": "High viewers, strict on AI/spam, loves nuanced mature advice"
+        },
+        {
+          "name": "r/SkincareAddiction",
+          "subscribers": 5042958,
+          "joined": true,
+          "weekly_activity": "Massive",
+          "tier": 1,
+          "karma_threshold": "Moderate (Best to comment on 'New')",
+          "strategy": "Direct troubleshooting of simple routine mistakes (over-exfoliation, lack of SPF)",
+          "rule_friction": "High",
+          "viewer_traffic": "Massive (5.0M)",
+          "viewer_priority_score": 6,
+          "notes": "Massive viewers but very rigid rules and aggressive bot filtering"
+        },
+        {
+          "name": "r/Skincare_Addiction",
+          "subscribers": 2014943,
+          "joined": true,
+          "weekly_activity": "Very High",
+          "tier": 1,
+          "karma_threshold": "Low",
+          "strategy": "Routine review and basic product pairing",
+          "rule_friction": "Low",
+          "viewer_traffic": "Massive (2.0M)",
+          "viewer_priority_score": 10,
+          "notes": "Ideal target: Low rules, relaxed moderation, huge viewer base"
+        },
+        {
+          "name": "r/acne",
+          "subscribers": 1747394,
+          "joined": true,
+          "weekly_activity": "Very High",
+          "tier": 1,
+          "karma_threshold": "Low",
+          "strategy": "Supportive comments on purging vs. breakouts and benzoyl peroxide usage",
+          "rule_friction": "Low",
+          "viewer_traffic": "Massive (1.75M)",
+          "viewer_priority_score": 10,
+          "notes": "Ideal target: Low rules, massive traffic, high upvote response on routine advice"
+        },
+        {
+          "name": "r/DermatologyQuestions",
+          "subscribers": 164526,
+          "joined": true,
+          "weekly_activity": "High",
+          "tier": 2,
+          "karma_threshold": "Low",
+          "strategy": "Non-diagnostic guidance (advising when to see an MD, distinguishing irritation from rash)",
+          "rule_friction": "Very Low",
+          "viewer_traffic": "Active (165k)",
+          "viewer_priority_score": 8,
+          "notes": "Zero barrier, rapid post turnover"
+        },
+        {
+          "name": "r/SkincareAddictionLux",
+          "subscribers": 142315,
+          "joined": true,
+          "weekly_activity": "High",
+          "tier": 2,
+          "karma_threshold": "Low",
+          "strategy": "High-end formulation comparisons and clinical aesthetician treatments",
+          "rule_friction": "Moderate",
+          "viewer_priority_score": 6
+        },
+        {
+          "name": "r/40PlusSkinCare",
+          "subscribers": 72682,
+          "joined": true,
+          "weekly_activity": "Moderate",
+          "tier": 2,
+          "karma_threshold": "Low",
+          "strategy": "Collagen loss, menopausal skin changes, rich ceramide creams",
+          "rule_friction": "Moderate",
+          "viewer_priority_score": 6
+        }
+      ]
+    },
+    "healthcare_and_medical": {
+      "priority": "Medium",
+      "communities": [
+        {
+          "name": "r/Health",
+          "subscribers": 3614288,
+          "joined": true,
+          "weekly_activity": "High",
+          "tier": 1,
+          "karma_threshold": "Low",
+          "strategy": "Common-sense science clarifications on public health articles (like vitamin K / nutrition)",
+          "rule_friction": "Moderate",
+          "viewer_priority_score": 6
+        },
+        {
+          "name": "r/healthcare",
+          "subscribers": 112366,
+          "joined": true,
+          "weekly_activity": "Moderate",
+          "tier": 2,
+          "karma_threshold": "Low",
+          "strategy": "General healthcare access and patient navigation topics",
+          "rule_friction": "Moderate",
+          "viewer_priority_score": 6
+        },
+        {
+          "name": "r/lasik",
+          "subscribers": 32643,
+          "joined": true,
+          "weekly_activity": "Moderate",
+          "tier": 2,
+          "karma_threshold": "Low",
+          "strategy": "Dry eye recovery timelines, artificial tear protocols, night halo progression",
+          "rule_friction": "Moderate",
+          "viewer_priority_score": 6
+        }
+      ]
+    }
+  },
+  "blacklisted_communities": [
+    {
+      "name": "r/PlasticSurgery",
+      "reason": "Subreddit Ban Evasion Filter triggered from prior account on this device/IP. Strictly forbidden to avoid sitewide escalation.",
+      "date_blacklisted": "2026-11-06"
+    },
+    {
+      "name": "r/CosmeticSurgery",
+      "reason": "Quarantined to protect account from automated Reddit IP/device ban evasion detection filters.",
+      "status": "BLACKLISTED"
+    },
+    {
+      "name": "r/rhinoplastyquestions",
+      "reason": "Quarantined to protect account from automated Reddit IP/device ban evasion detection filters.",
+      "status": "BLACKLISTED"
+    },
+    {
+      "name": "r/SeoulPlasticSurgery",
+      "reason": "Quarantined to protect account from automated Reddit IP/device ban evasion detection filters.",
+      "status": "BLACKLISTED"
+    },
+    {
+      "name": "r/KoreaPlasticSurgery",
+      "reason": "Quarantined to protect account from automated Reddit IP/device ban evasion detection filters.",
+      "status": "BLACKLISTED"
+    },
+    {
+      "name": "r/Facelift_Surgery",
+      "reason": "Quarantined to protect account from automated Reddit IP/device ban evasion detection filters.",
+      "status": "BLACKLISTED"
+    },
+    {
+      "name": "r/jawsurgery",
+      "reason": "Quarantined to protect account from automated Reddit IP/device ban evasion detection filters.",
+      "status": "BLACKLISTED"
+    },
+    {
+      "name": "r/chinlipo",
+      "reason": "Quarantined to protect account from automated Reddit IP/device ban evasion detection filters.",
+      "status": "BLACKLISTED"
+    },
+    {
+      "name": "r/tummytucksurgery",
+      "reason": "Quarantined to protect account from automated Reddit IP/device ban evasion detection filters.",
+      "status": "BLACKLISTED"
+    },
+    {
+      "name": "r/ExplantSurgery",
+      "reason": "Quarantined to protect account from automated Reddit IP/device ban evasion detection filters.",
+      "status": "BLACKLISTED"
+    },
+    {
+      "name": "r/revisionrhinoplasty",
+      "reason": "Quarantined to protect account from automated Reddit IP/device ban evasion detection filters.",
+      "status": "BLACKLISTED"
+    },
+    {
+      "name": "r/BotoxSupportCommunity",
+      "reason": "Quarantined to protect account from automated Reddit IP/device ban evasion detection filters.",
+      "status": "BLACKLISTED"
+    }
+  ]
+}

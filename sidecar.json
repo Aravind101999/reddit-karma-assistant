@@ -1,0 +1,45 @@
+{
+  "builtin": "schedule",
+  "args": [
+    "CRON_TZ=Asia/Kolkata */5 0-1,9,11-12,21-23 * * *",
+    "python3",
+    "/path/to/reddit-karma-assistant/shift_gatekeeper.py",
+    "--account=YOUR_REDDIT_USERNAME"
+  ],
+  "restart_policy": "always",
+  "display_name": "Reddit Karma Assistant - YOUR_REDDIT_USERNAME (6/Day)",
+  "description": "Daily Reddit growth (6 comments/day starting 2026-12-08 tonight toward 100 karma) for u/YOUR_REDDIT_USERNAME in Brave Browser (CDP port 9222) at 21:20, 22:30, 23:45, 01:00 (night/midnight) and 09:20, 12:00 IST. Enforces 60+ minute spacing, zero dashes, and zero medical advice.",
+  "agent_permissions": {
+    "workspace_uris": [
+      "file:///path/to/reddit-karma-assistant"
+    ],
+    "access_grants": [
+      "command(python3 /path/to/reddit-karma-assistant/shift_gatekeeper.py --account=YOUR_REDDIT_USERNAME)",
+      "command(node /path/to/reddit-karma-assistant/reddit_engine.js)",
+      "command(node)",
+      "command(curl -s http://127.0.0.1:9222/json/version)",
+      "command(open -g -a Brave Browser)",
+      "command(open -a Brave Browser)",
+      "command(osascript)",
+      "read_file(/path/to/reddit-karma-assistant/config.json)",
+      "read_file(/path/to/reddit-karma-assistant/activity_log.json)",
+      "read_file(/path/to/reddit-karma-assistant/activity_log_individual_quit.json)",
+      "read_file(/path/to/reddit-karma-assistant/activity_log_successful_pride.json)",
+      "read_file(/path/to/reddit-karma-assistant/gatekeeper_state.json)",
+      "write_file(/path/to/reddit-karma-assistant/activity_log.json)",
+      "write_file(/path/to/reddit-karma-assistant/config.json)",
+      "write_file(/path/to/reddit-karma-assistant/gatekeeper_state.json)",
+      "write_file(/path/to/reddit-karma-assistant/gatekeeper.log)",
+      "mcp(axuse/ax_desktop_windows)",
+      "mcp(axuse/ax_desktop_activate)",
+      "mcp(axuse/ax_desktop_ax_snapshot)",
+      "mcp(axuse/ax_desktop_ax_click)",
+      "mcp(axuse/ax_desktop_ax_set)",
+      "mcp(axuse/ax_desktop_ax_read)",
+      "mcp(axuse/ax_desktop_click)",
+      "mcp(axuse/ax_desktop_type)",
+      "mcp(axuse/ax_desktop_scroll)",
+      "mcp(axuse/ax_desktop_screenshot)"
+    ]
+  }
+}

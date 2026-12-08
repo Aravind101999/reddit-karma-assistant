@@ -1,0 +1,12 @@
+{
+  "name": "reddit-karma-assistant",
+  "displayName": "Reddit Karma Assistant",
+  "description": "Single-account Reddit warmup and karma-growth system with anti-WAF CDP human-typing mechanics, proven high-upvote patterns, zero-dash anti-AI guardrails, and zero-medical-advice safety.",
+  "version": "2.0.0",
+  "author": "Antigravity Engineering",
+  "suggestedPrompts": [
+    "Run /reddit-karma-assistant warmup comment in Brave CDP 9222",
+    "Verify logged-in Reddit session and scan fresh low-risk posts",
+    "Check shift_gatekeeper status and update activity log"
+  ]
+}

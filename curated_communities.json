@@ -1,0 +1,72 @@
+{
+  "curated_target_communities": [
+    {
+      "name": "r/muacirclejerk",
+      "category": "Beauty & Makeup Satire / Memes",
+      "rules": "Low Rules / No Karma Wall",
+      "description": "High engagement satire and makeup humor. Ideal for natural 1-2 line or 3-4 word witty remarks."
+    },
+    {
+      "name": "r/SCAcirclejerk",
+      "category": "Skincare Satire & Memes",
+      "rules": "Low Rules / No Karma Wall",
+      "description": "Skincare memes, satirical routine jokes, zero strict karma barrier."
+    },
+    {
+      "name": "r/popping",
+      "category": "Dermatology & Aesthetic Entertainment",
+      "rules": "Low Rules",
+      "description": "Massive satisfaction and extraction community. Short 2-4 word natural comments get instant organic upvotes."
+    },
+    {
+      "name": "r/GymMemes",
+      "category": "Health & Fitness Memes",
+      "rules": "Low Rules",
+      "description": "Workout and recovery memes. Short relatable reactions."
+    },
+    {
+      "name": "r/healthmemes",
+      "category": "Health & Wellness Memes",
+      "rules": "Low Rules",
+      "description": "Relatable wellness, doctor visits, sleep, hydration humor."
+    },
+    {
+      "name": "r/Microneedling",
+      "category": "Aesthetic Treatments",
+      "rules": "No Rules",
+      "description": "At-home and clinical microneedling discussions."
+    },
+    {
+      "name": "r/cosmeticsurgery",
+      "category": "Cosmetics & Surgery",
+      "rules": "No Rules",
+      "description": "Safe, relaxed aesthetic procedure discussions."
+    },
+    {
+      "name": "r/chinlipo",
+      "category": "Cosmetics & Surgery",
+      "rules": "No Rules",
+      "description": "Compression garment advice and swelling questions."
+    },
+    {
+      "name": "r/BotoxSupportCommunity",
+      "category": "Cosmetics & Surgery",
+      "rules": "No Rules",
+      "description": "Dysport/Botox onset timelines and reassurance."
+    }
+  ],
+  "blacklisted_communities": [
+    {
+      "name": "r/PlasticSurgery",
+      "reason": "Automated IP/device ban evasion detection filter. Strictly forbidden."
+    },
+    {
+      "name": "r/koreanskincare",
+      "reason": "Previous account association trigger."
+    },
+    {
+      "name": "r/KoreanBeauty",
+      "reason": "Aggressive new account spam filter triggered [Removed by Reddit]."
+    }
+  ]
+}

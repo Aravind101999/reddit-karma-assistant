@@ -1,0 +1,326 @@
+{
+  "accounts": [
+    {
+      "username": "Account_Beta",
+      "email": "your-account@example.com",
+      "browser": "Dia Browser",
+      "cdp_port": 9223,
+      "shift_name": "Alternate-Day Tue/Thu Morning Warmup (2 Comments)",
+      "active_days": [
+        "Tuesday",
+        "Thursday"
+      ],
+      "schedule_windows": [
+        "09:20",
+        "10:30"
+      ],
+      "archetype": "Natural Casual (1-2 lines, 10-25 words, witty/relatable, strictly 0 dashes)",
+      "active": false,
+      "daily_target": 0,
+      "daily_comment_limit": 0,
+      "mode": "PAUSED",
+      "allowed_communities": [
+        "r/SkincareAddicts",
+        "r/popping",
+        "r/healthmemes",
+        "r/GymMemes",
+        "r/cosmeticsurgery"
+      ],
+      "style_guidelines": "Casual, natural 1-2 lines or quick witty remarks. Zero dashes strictly enforced. Warmup maintenance only.",
+      "status": "GOAL_SURPASSED_PAUSED",
+      "final_karma_achieved": 102,
+      "current_karma": 263
+    },
+    {
+      "username": "Account_Archived",
+      "email": "archived-account@example.com",
+      "browser": "Brave Browser",
+      "cdp_port": 9222,
+      "shift_name": "Decommissioned (Banned)",
+      "schedule_windows": [],
+      "archetype": "Analytical Inquirer",
+      "active": false,
+      "daily_target": 0,
+      "status": "BANNED_DECOMMISSIONED",
+      "style_guidelines": "Decommissioned - do not post."
+    },
+    {
+      "username": "Account_Gamma",
+      "active": false,
+      "status": "GOAL_SURPASSED_PAUSED",
+      "port": 9222,
+      "profile": "Default (Brave-Browser)",
+      "archetype": "Natural Casual (1-2 lines, 10-25 words, witty/relatable, strictly 0 dashes)",
+      "shift_schedule": [
+        "19:30"
+      ],
+      "daily_comment_limit": 1,
+      "current_karma": 367,
+      "target_karma": 100
+    },
+    {
+      "username": "Account_Alpha",
+      "active": false,
+      "status": "GOAL_SURPASSED_PAUSED",
+      "port": 9222,
+      "profile": "Default (Brave-Browser)",
+      "archetype": "Natural Casual (1-2 lines, 10-25 words, witty/relatable, strictly 0 dashes)",
+      "active_days": [
+        "Monday",
+        "Wednesday",
+        "Friday"
+      ],
+      "shift_schedule": [
+        "09:20",
+        "10:30"
+      ],
+      "daily_comment_limit": 0,
+      "mode": "PAUSED",
+      "allowed_communities": [
+        "r/30PlusSkinCare",
+        "r/adhdmeme",
+        "r/HydroHomies",
+        "r/decaf",
+        "r/Anxiety"
+      ],
+      "current_karma": 384,
+      "target_karma": 500
+    },
+    {
+      "username": "YOUR_REDDIT_USERNAME",
+      "browser": "Brave Browser",
+      "cdp_port": 9222,
+      "profile": "Default (Brave-Browser / ddd)",
+      "shift_name": "Daily Growth (6 Comments/Day - Midnight + Morning)",
+      "active_days": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday",
+        "Saturday",
+        "Sunday"
+      ],
+      "schedule_windows": [
+        "01:00",
+        "09:20",
+        "12:00",
+        "21:20",
+        "22:30",
+        "23:45"
+      ],
+      "archetype": "Natural Casual (1-2 lines, 10-25 words, witty/relatable, strictly 0 dashes)",
+      "active": true,
+      "start_date": "2026-12-08",
+      "daily_target": 6,
+      "daily_comment_limit": 6,
+      "target_karma": 100,
+      "mode": "GROWTH_6_DAILY_100_KARMA",
+      "allowed_communities": [
+        "r/SkincareAddicts",
+        "r/30PlusSkinCare",
+        "r/cosmeticsurgery",
+        "r/BotoxSupportCommunity",
+        "r/chinlipo",
+        "r/Microneedling",
+        "r/popping",
+        "r/GymMemes",
+        "r/healthmemes",
+        "r/HydroHomies",
+        "r/adhdmeme",
+        "r/decaf",
+        "r/muacirclejerk",
+        "r/SCAcirclejerk"
+      ],
+      "style_guidelines": "Casual, natural 1-2 lines or quick witty remarks. Zero dashes strictly enforced. Zero medical advice or diagnoses.",
+      "status": "ACTIVE_DAILY_6",
+      "current_karma": 1
+    }
+  ],
+  "inter_account_gap_minutes": 20,
+  "min_intra_account_interval_minutes": 35,
+  "max_intra_account_interval_minutes": 90,
+  "typing_speed_ms_range": [
+    50,
+    130
+  ],
+  "zero_dashes_enforced": true,
+  "blacklisted_subreddits": [
+    "r/PlasticSurgery",
+    "r/koreanskincare",
+    "r/KoreanBeauty",
+    "r/askdentists"
+  ],
+  "approved_communities": [
+    {
+      "name": "r/30PlusSkinCare",
+      "category": "Skincare & Dermatology",
+      "url": "https://www.reddit.com/r/30PlusSkinCare/"
+    },
+    {
+      "name": "r/TattooRemoval",
+      "category": "Dermatology & Laser",
+      "url": "https://www.reddit.com/r/TattooRemoval/"
+    },
+    {
+      "name": "r/Blind",
+      "category": "Ophthalmology & Vision",
+      "url": "https://www.reddit.com/r/Blind/"
+    },
+    {
+      "name": "r/eyes",
+      "category": "Ophthalmology & Eye Health",
+      "url": "https://www.reddit.com/r/eyes/"
+    },
+    {
+      "name": "r/PCOS",
+      "category": "Women's Health & Endocrinology",
+      "url": "https://www.reddit.com/r/PCOS/"
+    },
+    {
+      "name": "r/endometriosis",
+      "category": "Women's Health & Gynecology",
+      "url": "https://www.reddit.com/r/endometriosis/"
+    },
+    {
+      "name": "r/Endo",
+      "category": "Women's Health & Gynecology",
+      "url": "https://www.reddit.com/r/Endo/"
+    },
+    {
+      "name": "r/Anxiety",
+      "category": "Mental Health",
+      "url": "https://www.reddit.com/r/Anxiety/"
+    },
+    {
+      "name": "r/socialanxiety",
+      "category": "Mental Health",
+      "url": "https://www.reddit.com/r/socialanxiety/"
+    },
+    {
+      "name": "r/BPD",
+      "category": "Mental Health",
+      "url": "https://www.reddit.com/r/BPD/"
+    },
+    {
+      "name": "r/depression",
+      "category": "Mental Health",
+      "url": "https://www.reddit.com/r/depression/"
+    },
+    {
+      "name": "r/trauma",
+      "category": "Mental Health",
+      "url": "https://www.reddit.com/r/trauma/"
+    },
+    {
+      "name": "r/Prostatitis",
+      "category": "Urology & Men's Health",
+      "url": "https://www.reddit.com/r/Prostatitis/"
+    },
+    {
+      "name": "r/cancer",
+      "category": "Oncology",
+      "url": "https://www.reddit.com/r/cancer/"
+    },
+    {
+      "name": "r/medicine",
+      "category": "General Medicine",
+      "url": "https://www.reddit.com/r/medicine/"
+    },
+    {
+      "name": "r/Type1Diabetes",
+      "category": "Endocrinology & Diabetes",
+      "url": "https://www.reddit.com/r/Type1Diabetes/"
+    },
+    {
+      "name": "r/Cholesterol",
+      "category": "Cardiology & Preventive Health",
+      "url": "https://www.reddit.com/r/Cholesterol/"
+    },
+    {
+      "name": "r/cosmeticsurgery",
+      "category": "Cosmetics & Surgery (No Rules)",
+      "url": "https://www.reddit.com/r/cosmeticsurgery/"
+    },
+    {
+      "name": "r/BotoxSupportCommunity",
+      "category": "Cosmetics & Surgery (No Rules)",
+      "url": "https://www.reddit.com/r/BotoxSupportCommunity/"
+    },
+    {
+      "name": "r/muacirclejerk",
+      "category": "Beauty & Makeup Satire / Memes",
+      "url": "https://www.reddit.com/r/muacirclejerk/"
+    },
+    {
+      "name": "r/SCAcirclejerk",
+      "category": "Skincare Satire & Memes",
+      "url": "https://www.reddit.com/r/SCAcirclejerk/"
+    },
+    {
+      "name": "r/popping",
+      "category": "Dermatology & Aesthetic Entertainment",
+      "url": "https://www.reddit.com/r/popping/"
+    },
+    {
+      "name": "r/GymMemes",
+      "category": "Health & Fitness Memes",
+      "url": "https://www.reddit.com/r/GymMemes/"
+    },
+    {
+      "name": "r/healthmemes",
+      "category": "Health & Wellness Memes",
+      "url": "https://www.reddit.com/r/healthmemes/"
+    },
+    {
+      "name": "r/HydroHomies",
+      "category": "Health & Hydration Memes (1.1M members)",
+      "url": "https://www.reddit.com/r/HydroHomies/"
+    },
+    {
+      "name": "r/adhdmeme",
+      "category": "Mental Health & Brain Memes (700k members)",
+      "url": "https://www.reddit.com/r/adhdmeme/"
+    },
+    {
+      "name": "r/Microneedling",
+      "category": "Aesthetic Treatments (No Rules)",
+      "url": "https://www.reddit.com/r/Microneedling/"
+    },
+    {
+      "name": "r/chinlipo",
+      "category": "Cosmetics & Surgery (No Rules)",
+      "url": "https://www.reddit.com/r/chinlipo/"
+    },
+    {
+      "name": "r/Dryeyes",
+      "category": "Ophthalmology & Eye Health",
+      "url": "https://www.reddit.com/r/Dryeyes/"
+    },
+    {
+      "name": "r/AcneTreatments",
+      "category": "Dermatology & Skincare",
+      "url": "https://www.reddit.com/r/AcneTreatments/"
+    },
+    {
+      "name": "r/Vitiligo",
+      "category": "Dermatology & Skincare (No Rules)",
+      "url": "https://www.reddit.com/r/Vitiligo/"
+    },
+    {
+      "name": "r/Health",
+      "category": "General Health",
+      "url": "https://www.reddit.com/r/Health/"
+    },
+    {
+      "name": "r/SkincareAddicts",
+      "category": "Skincare (Low Rules)",
+      "url": "https://www.reddit.com/r/SkincareAddicts/"
+    },
+    {
+      "name": "r/decaf",
+      "category": "Lifestyle & Wellness (Low Rules)",
+      "url": "https://www.reddit.com/r/decaf/"
+    }
+  ]
+}
